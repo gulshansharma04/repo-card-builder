@@ -1,0 +1,172 @@
+# Business capability keyword map.
+#
+# Edit this file when you want the Repo Card scanner to recognize more
+# business capabilities. Keep the format simple:
+#
+# capabilities:
+#   capability_name:
+#     - keyword
+#     - another keyword
+#
+# The scanner matches these keywords against repo names, README text, route
+# names, controller/resource names, package names, and config file names.
+
+capabilities:
+  checkout:
+    - checkout
+    - cart checkout
+    - submit order
+    - submitorder
+  ordering:
+    - order
+    - orders
+    - ordering
+    - order management
+    - submit order
+    - order status
+    - order data
+  billing:
+    - billing
+    - bill
+    - invoice
+    - invoices
+    - bill preference
+    - installment billing
+    - payment terms
+  customer_profile:
+    - customer profile
+    - profile
+    - personal info
+    - personal information
+    - customer details
+    - account profile
+  notifications:
+    - notification
+    - notifications
+    - notify
+    - alert
+    - alerts
+    - email notification
+    - sms notification
+  entitlements:
+    - entitlement
+    - entitlements
+    - eligibility
+    - eligible
+    - authorization
+    - consent
+  payments:
+    - payment
+    - payments
+    - pay
+    - credit card
+    - paypal
+    - apple pay
+    - autopay
+    - tender
+  authentication:
+    - authentication
+    - authenticate
+    - auth
+    - login
+    - sign in
+    - token
+    - jwt
+  support:
+    - support
+    - help
+    - support request
+    - customer support
+    - case
+    - ticket
+  analytics:
+    - analytics
+    - metric
+    - metrics
+    - telemetry
+    - tracking
+  reporting:
+    - report
+    - reports
+    - reporting
+    - dashboard
+    - export
+  field_service:
+    - field service
+    - technician
+    - dispatch
+    - appointment
+    - service visit
+  installation:
+    - installation
+    - install
+    - installer
+    - activation
+  provisioning:
+    - provisioning
+    - provision
+    - fulfillment
+    - service activation
+    - activation
+  messaging:
+    - messaging
+    - message
+    - messages
+    - sms
+    - mms
+    - twilio
+    - email
+    - jms
+    - kafka
+  identity_access:
+    - identity access
+    - access id
+    - accessid
+    - identity
+    - user access
+    - authorization
+    - role
+    - roles
+    - permission
+    - permissions
+  account:
+    - account
+    - accounts
+    - account setup
+    - account details
+  cart:
+    - cart
+    - basket
+    - line item
+    - line items
+  catalog:
+    - catalog
+    - product catalog
+    - product
+    - products
+    - offer
+    - offers
+  credit_risk:
+    - credit
+    - credit check
+    - credit policy
+    - fraud
+    - risk
+    - risk assessment
+  shipping:
+    - shipping
+    - shipment
+    - delivery
+    - address validation
+    - service address
+  pricing:
+    - pricing
+    - price
+    - prices
+    - discount
+    - coupon
+    - promotion
+  subscription:
+    - subscription
+    - subscriptions
+    - recurring

@@ -1,0 +1,68 @@
+{
+  "apis_or_routes": [],
+  "application_role": "Role could not be determined from safe scan signals.",
+  "business_capabilities": [
+    "Offers",
+    "catalog"
+  ],
+  "classification_signals": {},
+  "confidence": {
+    "level": "low",
+    "reason": "Confidence is low because no strong deterministic classification signal was found.",
+    "score": 0.3
+  },
+  "configs": [],
+  "controller_names": [],
+  "database_objects": [],
+  "dependencies": [],
+  "deployment_files": [],
+  "evidence": [
+    {
+      "detail": "README headings and short descriptive lines were used.",
+      "path": "README.md",
+      "type": "readme"
+    },
+    {
+      "detail": "Matched catalog using keyword 'offers'.",
+      "path": "repo names",
+      "type": "business_capability"
+    }
+  ],
+  "external_integrations": [],
+  "file_counts": {
+    "total_files": 1
+  },
+  "important_files": [
+    "README.md"
+  ],
+  "key_directories": [],
+  "languages_inferred_from_extensions": [],
+  "local_path": "C:\\AI_SDLC\\repo-card-builder\\cloned-repos\\apm0015942-ollie-offers-frontend-app",
+  "owners": [],
+  "package_names": [],
+  "readme_signals": [
+    {
+      "headings": [],
+      "path": "README.md",
+      "short_signals": []
+    }
+  ],
+  "repo_name": "apm0015942-ollie-offers-frontend-app",
+  "repo_type": "unknown",
+  "repo_url": "https://github.com/gulshansharma04/apm0015942-ollie-offers-frontend-app",
+  "requirement_keywords": [
+    "offers"
+  ],
+  "scan_available": true,
+  "scan_policy": {
+    "ai_model_called": false,
+    "full_source_code_sent_to_ai": false,
+    "secret_files_skipped": true,
+    "source_files_sampled_for_framework_signals": true
+  },
+  "scheduled_jobs": [],
+  "skipped_sensitive_files": [],
+  "source_signal_files_scanned": 0,
+  "test_locations": [],
+  "ui_components": []
+}

@@ -1,0 +1,609 @@
+{
+  "apis_or_routes": [
+    "src/main/java/com/att/idp/videoservices/resource",
+    "src/main/java/com/att/idp/videoservices/resource/CreditCheckResource.java: @Path(\"/v1\")",
+    "src/main/java/com/att/idp/videoservices/resource/CreditCheckResource.java: @POST",
+    "src/main/java/com/att/idp/videoservices/resource/CreditCheckResource.java: @Path(\"/unifiedcreditcheck\")",
+    "src/main/java/com/att/idp/videoservices/resource/CreditCheckResource.java",
+    "src/main/java/com/att/idp/videoservices/resource/CreditCheckResourceImpl.java",
+    "src/main/java/com/att/idp/videoservices/resource/package-info.java",
+    "src/main/java/com/att/idp/videoservices/resource/TVODResource.java: @Path(\"/v1\")",
+    "src/main/java/com/att/idp/videoservices/resource/TVODResource.java: @POST",
+    "src/main/java/com/att/idp/videoservices/resource/TVODResource.java: @Path(\"/getPlaylist\")",
+    "src/main/java/com/att/idp/videoservices/resource/TVODResource.java: @Path(\"/cancelVOD\")",
+    "src/main/java/com/att/idp/videoservices/resource/TVODResource.java: @Path(\"/VODHistory\")",
+    "src/main/java/com/att/idp/videoservices/resource/TVODResource.java",
+    "src/main/java/com/att/idp/videoservices/resource/TVODResourceImpl.java",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java: @Path(\"/v1\")",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java: @POST",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java: @Path(\"/sendsms\")",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java: @Path(\"/partnertransactions\")",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java: @Path(\"/sendsmsevents\")",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java: @DELETE",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java: @Path(\"/deleteSyncMessages\")",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java: @Path(\"/updateSMSDeliveryStatus\")",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java: @Path(\"/trackSMSDelivery\")",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java: @Path(\"/tracksmsoptoutstatus\")",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java: @Path(\"/updatesmsoptoutstatus\")",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java: @Path(\"/affirmCheckout\")",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java: @Path(\"/affirmResendCheckout\")",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java: @Path(\"/affirmCheckoutStatus\")",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java: @GET",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java: @Path(\"/dmalookup/{billingAccountNumber}\")",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java: @Path(\"/affirmCheckoutStatus/opus\")",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java: @Path(\"/affirmCheckoutStatus/dsi\")",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResource.java",
+    "src/main/java/com/att/idp/videoservices/resource/VideoServicesResourceImpl.java",
+    "src/main/resources",
+    "src/main/resources/application-voltage-config.properties.local",
+    "src/main/resources/banner.txt",
+    "src/main/resources/errormapping.properties",
+    "src/main/resources/errormessages.properties",
+    "src/main/resources/esapi-java-logging.properties",
+    "src/main/resources/ESAPI.properties",
+    "src/main/resources/logmessages.properties",
+    "src/main/resources/smstext.json",
+    "src/main/resources/validation.properties",
+    "src/main/resources/META-INF",
+    "src/main/resources/META-INF/resources",
+    "src/main/resources/META-INF/resources/videoservicesms",
+    "src/main/resources/META-INF/resources/videoservicesms/att-logo.png",
+    "src/main/resources/META-INF/resources/videoservicesms/swagger",
+    "src/main/resources/META-INF/resources/videoservicesms/swagger/favicon-16x16.png"
+  ],
+  "application_role": "Provides backend service or API behavior using Java and Spring/JAX-RS style signals.",
+  "business_capabilities": [
+    "Digital",
+    "account",
+    "billing",
+    "checkout",
+    "credit_risk",
+    "identity_access",
+    "messaging"
+  ],
+  "classification_signals": {
+    "config_repo": {
+      "evidence": [
+        {
+          "detail": "Configuration file found.",
+          "path": "Jenkinsfile",
+          "weight": 1
+        },
+        {
+          "detail": "Configuration-focused directory found.",
+          "path": "opt/ajsc/etc/config",
+          "weight": 2
+        },
+        {
+          "detail": "Configuration file found.",
+          "path": "opt/ajsc/etc/config/application.properties",
+          "weight": 1
+        },
+        {
+          "detail": "Configuration-focused directory found.",
+          "path": "opt/ajsc/etc/config/logback",
+          "weight": 2
+        },
+        {
+          "detail": "Configuration file found.",
+          "path": "src/main/docker/Dockerfile",
+          "weight": 1
+        },
+        {
+          "detail": "Configuration-focused directory found.",
+          "path": "src/main/java/com/att/idp/videoservices/config",
+          "weight": 2
+        },
+        {
+          "detail": "Configuration-focused directory found.",
+          "path": "src/test/ist/cadevtest/VideoServicesMs/Configs",
+          "weight": 2
+        }
+      ],
+      "score": 11
+    },
+    "database_migration_repo": {
+      "evidence": [
+        {
+          "detail": "Java persistence annotation/repository signal found.",
+          "path": "src/main/java/com/att/idp/videoservices/dmamodels/AccountDmaDetails.java",
+          "weight": 1
+        },
+        {
+          "detail": "Java persistence annotation/repository signal found.",
+          "path": "src/main/java/com/att/idp/videoservices/dmarepository/DmaLookUpRepository.java",
+          "weight": 1
+        },
+        {
+          "detail": "Database/persistence directory found.",
+          "path": "src/main/resources/schemas",
+          "weight": 2
+        },
+        {
+          "detail": "Database/persistence directory found.",
+          "path": "src/main/resources/schemas/csi_CreditAndValidation_270.0_schema",
+          "weight": 2
+        }
+      ],
+      "score": 6
+    },
+    "infrastructure_repo": {
+      "evidence": [
+        {
+          "detail": "Deployment or infrastructure file found.",
+          "path": "Jenkinsfile",
+          "weight": 2
+        },
+        {
+          "detail": "Deployment or infrastructure file found.",
+          "path": "src/main/docker/Dockerfile",
+          "weight": 2
+        }
+      ],
+      "score": 4
+    },
+    "java_spring_service": {
+      "evidence": [
+        {
+          "detail": "Java build file contains Spring/JAX-RS web service dependencies.",
+          "path": "pom.xml",
+          "weight": 5
+        },
+        {
+          "detail": "Spring framework import or controller annotation found.",
+          "path": "src/main/java/com/att/idp/videoservices/Application.java",
+          "weight": 4
+        },
+        {
+          "detail": "Spring framework import or controller annotation found.",
+          "path": "src/main/java/com/att/idp/videoservices/affirm/client/AffirmClient.java",
+          "weight": 4
+        },
+        {
+          "detail": "Spring framework import or controller annotation found.",
+          "path": "src/main/java/com/att/idp/videoservices/config/JerseyConfiguration.java",
+          "weight": 4
+        },
+        {
+          "detail": "JAX-RS route annotation/import found.",
+          "path": "src/main/java/com/att/idp/videoservices/config/JerseyConfiguration.java",
+          "weight": 3
+        },
+        {
+          "detail": "Spring framework import or controller annotation found.",
+          "path": "src/main/java/com/att/idp/videoservices/config/ManagedShutdownConfiguration.java",
+          "weight": 4
+        },
+        {
+          "detail": "Spring framework import or controller annotation found.",
+          "path": "src/main/java/com/att/idp/videoservices/dmamodels/DmaResponseBody.java",
+          "weight": 4
+        },
+        {
+          "detail": "Spring framework import or controller annotation found.",
+          "path": "src/main/java/com/att/idp/videoservices/dmarepository/DmaLookUpRepository.java",
+          "weight": 4
+        },
+        {
+          "detail": "Spring framework import or controller annotation found.",
+          "path": "src/main/java/com/att/idp/videoservices/dsi/client/DsiClient.java",
+          "weight": 4
+        },
+        {
+          "detail": "JAX-RS route annotation/import found.",
+          "path": "src/main/java/com/att/idp/videoservices/exception/AffirmExceptionMapper.java",
+          "weight": 3
+        },
+        {
+          "detail": "Spring framework import or controller annotation found.",
+          "path": "src/main/java/com/att/idp/videoservices/exception/ExceptionHandler.java",
+          "weight": 4
+        },
+        {
+          "detail": "JAX-RS route annotation/import found.",
+          "path": "src/main/java/com/att/idp/videoservices/exception/TVODExceptionMapper.java",
+          "weight": 3
+        },
+        {
+          "detail": "Spring framework import or controller annotation found.",
+          "path": "src/main/java/com/att/idp/videoservices/integration/csi/CsiEuccSoapClient.java",
+          "weight": 4
+        },
+        {
+          "detail": "Spring framework import or controller annotation found.",
+          "path": "src/main/java/com/att/idp/videoservices/integration/csi/processor/CSIEuccProcessor.java",
+          "weight": 4
+        },
+        {
+          "detail": "Spring framework import or controller annotation found.",
+          "path": "src/main/java/com/att/idp/videoservices/integration/csi/request/builder/CsiEuccRequestBuilder.java",
+          "weight": 4
+        },
+        {
+          "detail": "Spring framework import or controller annotation found.",
+          "path": "src/main/java/com/att/idp/videoservices/integration/csi/response/CsiEuccResponseMapper.java",
+          "weight": 4
+        },
+        {
+          "detail": "Spring framework import or controller annotation found.",
+          "path": "src/main/java/com/att/idp/videoservices/integration/evergent/client/EvergentRestClient.java",
+          "weight": 4
+        },
+        {
+          "detail": "Spring framework import or controller annotation found.",
+          "path": "src/main/java/com/att/idp/videoservices/integration/tvod/TVODClient.java",
+          "weight": 4
+        },
+        {
+          "detail": "Spring framework import or controller annotation found.",
+          "path": "src/main/java/com/att/idp/videoservices/kafka/KafkaAffirmCheckoutStatus.java",
+          "weight": 4
+        },
+        {
+          "detail": "Spring framework import or controller annotation found.",
+          "path": "src/main/java/com/att/idp/videoservices/kafka/KafkaAffirmCheckoutStatusDSI.java",
+          "weight": 4
+        }
+      ],
+      "score": 100
+    }
+  },
+  "confidence": {
+    "level": "high",
+    "reason": "Confidence is based on weighted deterministic evidence. Top classification signal: Java Spring service with score 100.",
+    "score": 0.95
+  },
+  "configs": [
+    "Jenkinsfile",
+    "pom.xml",
+    "opt/ajsc/etc/config/AAFUserRoles.properties",
+    "opt/ajsc/etc/config/application-voltage-config.properties",
+    "opt/ajsc/etc/config/application.properties",
+    "opt/ajsc/etc/config/audit4j.conf.yaml",
+    "opt/ajsc/etc/config/cadi.properties",
+    "opt/ajsc/etc/config/custom-mdc-headers.properties",
+    "opt/ajsc/etc/config/redis.properties",
+    "opt/ajsc/etc/config/security-filter-config.yaml",
+    "opt/ajsc/etc/config/system.properties",
+    "opt/ajsc/etc/config/voltage_encryption.yaml",
+    "src/main/docker/Dockerfile",
+    "src/main/resources/errormapping.properties",
+    "src/main/resources/errormessages.properties",
+    "src/main/resources/esapi-java-logging.properties",
+    "src/main/resources/ESAPI.properties",
+    "src/main/resources/logmessages.properties",
+    "src/main/resources/smstext.json",
+    "src/main/resources/validation.properties",
+    "src/test/resources/application-test.properties",
+    "src/test/resources/testmessages.properties"
+  ],
+  "controller_names": [
+    "CreditCheckResource",
+    "CreditCheckResourceImpl",
+    "package-info",
+    "TVODResource",
+    "TVODResourceImpl",
+    "VideoServicesResource",
+    "VideoServicesResourceImpl"
+  ],
+  "database_objects": [
+    "src/main/java/com/att/idp/videoservices/dmamodels/AccountDmaDetails.java",
+    "src/main/java/com/att/idp/videoservices/dmarepository/DmaLookUpRepository.java",
+    "src/main/resources/schemas",
+    "src/main/resources/schemas/csi_CreditAndValidation_270.0_schema",
+    "src/main/resources/schemas/csi_CreditAndValidation_270.0_schema/CommonDataModel.xsd",
+    "src/main/resources/schemas/csi_CreditAndValidation_270.0_schema/CreditAndValidationCSI.wsdl",
+    "src/main/resources/schemas/csi_CreditAndValidation_270.0_schema/ErrorResponse-CDM.xsd",
+    "src/main/resources/schemas/csi_CreditAndValidation_270.0_schema/ExecuteUnifiedCreditCheckRequest.xsd",
+    "src/main/resources/schemas/csi_CreditAndValidation_270.0_schema/ExecuteUnifiedCreditCheckResponse.xsd",
+    "src/main/resources/schemas/csi_CreditAndValidation_270.0_schema/MessageHeader-CDM.xsd",
+    "src/main/resources/schemas/csi_CreditAndValidation_270.0_schema/SoapFault-CDM.xsd",
+    "src/main/resources/schemas/csi_CreditAndValidation_270.0_schema/SoapFaultDetails-CDM.xsd"
+  ],
+  "dependencies": [
+    "VideoServicesMs",
+    "sdk-java-parent",
+    "ojdbc8",
+    "jasypt-spring-boot-starter",
+    "spring-boot-starter-data-jpa",
+    "idp-shutdown-jersey",
+    "idp-shutdown-actuator",
+    "idp-common-utility",
+    "idp-voltage-decrypt",
+    "idp-voltage-encrypt",
+    "twilio",
+    "httpclient",
+    "spring-kafka",
+    "jackson-core",
+    "jackson-annotations",
+    "jackson-databind",
+    "jackson-datatype-jsr310",
+    "slf4j-api",
+    "jaxb-api",
+    "jaxb-runtime",
+    "json",
+    "spring-boot-starter-cache",
+    "jackson-dataformat-smile",
+    "pact-jvm-provider-junit_2.12",
+    "guava",
+    "spring-data-redis",
+    "jedis",
+    "soap-api-client",
+    "ejb-client",
+    "maven-resources-plugin",
+    "maven-jar-plugin",
+    "spring-boot-maven-plugin",
+    "maven-surefire-plugin",
+    "maven-failsafe-plugin",
+    "jacoco-maven-plugin",
+    "pact-jvm-provider-maven_2.11",
+    "swagger-maven-plugin",
+    "maven-compiler-plugin",
+    "groovy-eclipse-compiler",
+    "groovy-eclipse-batch",
+    "docker-maven-plugin",
+    "maven-jaxb2-plugin",
+    "jaxb2-basics",
+    "maven-dependency-plugin",
+    "voltagescript",
+    "voltagetruststore"
+  ],
+  "deployment_files": [
+    "Jenkinsfile",
+    "src/main/docker/Dockerfile"
+  ],
+  "evidence": [
+    {
+      "detail": "README headings and short descriptive lines were used.",
+      "path": "README.md",
+      "type": "readme"
+    },
+    {
+      "detail": "Java Spring service: Java build file contains Spring/JAX-RS web service dependencies.",
+      "path": "pom.xml",
+      "type": "classification"
+    },
+    {
+      "detail": "Java Spring service: Spring framework import or controller annotation found.",
+      "path": "src/main/java/com/att/idp/videoservices/Application.java",
+      "type": "classification"
+    },
+    {
+      "detail": "Java Spring service: Spring framework import or controller annotation found.",
+      "path": "src/main/java/com/att/idp/videoservices/affirm/client/AffirmClient.java",
+      "type": "classification"
+    },
+    {
+      "detail": "config repo: Configuration file found.",
+      "path": "Jenkinsfile",
+      "type": "classification"
+    },
+    {
+      "detail": "config repo: Configuration-focused directory found.",
+      "path": "opt/ajsc/etc/config",
+      "type": "classification"
+    },
+    {
+      "detail": "config repo: Configuration file found.",
+      "path": "opt/ajsc/etc/config/application.properties",
+      "type": "classification"
+    },
+    {
+      "detail": "database/migration repo: Java persistence annotation/repository signal found.",
+      "path": "src/main/java/com/att/idp/videoservices/dmamodels/AccountDmaDetails.java",
+      "type": "classification"
+    },
+    {
+      "detail": "database/migration repo: Java persistence annotation/repository signal found.",
+      "path": "src/main/java/com/att/idp/videoservices/dmarepository/DmaLookUpRepository.java",
+      "type": "classification"
+    },
+    {
+      "detail": "database/migration repo: Database/persistence directory found.",
+      "path": "src/main/resources/schemas",
+      "type": "classification"
+    },
+    {
+      "detail": "infrastructure repo: Deployment or infrastructure file found.",
+      "path": "Jenkinsfile",
+      "type": "classification"
+    },
+    {
+      "detail": "infrastructure repo: Deployment or infrastructure file found.",
+      "path": "src/main/docker/Dockerfile",
+      "type": "classification"
+    },
+    {
+      "detail": "Matched account using keyword 'account'.",
+      "path": "route names",
+      "type": "business_capability"
+    },
+    {
+      "detail": "Matched billing using keyword 'billing'.",
+      "path": "route names",
+      "type": "business_capability"
+    },
+    {
+      "detail": "Matched checkout using keyword 'checkout'.",
+      "path": "route names",
+      "type": "business_capability"
+    },
+    {
+      "detail": "Matched credit_risk using keyword 'credit'.",
+      "path": "route names",
+      "type": "business_capability"
+    },
+    {
+      "detail": "Matched identity_access using keyword 'roles'.",
+      "path": "config names",
+      "type": "business_capability"
+    },
+    {
+      "detail": "Matched messaging using keyword 'message'.",
+      "path": "package names",
+      "type": "business_capability"
+    },
+    {
+      "detail": "Found 46 dependency name(s).",
+      "path": "dependency manifests",
+      "type": "dependencies"
+    }
+  ],
+  "external_integrations": [
+    "Kafka",
+    "Redis",
+    "Twilio"
+  ],
+  "file_counts": {
+    "source_files": 217,
+    "total_files": 299
+  },
+  "important_files": [
+    "Jenkinsfile",
+    "pom.xml",
+    "README.md",
+    "opt/ajsc/etc/config/application.properties",
+    "src/main/docker/Dockerfile"
+  ],
+  "key_directories": [
+    "src",
+    "opt",
+    "twilio"
+  ],
+  "languages_inferred_from_extensions": [
+    "Java",
+    "JavaScript"
+  ],
+  "local_path": "C:\\AI_SDLC\\repo-card-builder\\cloned-repos\\apm0015942-dpd-videoservicesms",
+  "owners": [],
+  "package_names": [
+    "com.att.idp.videoservices",
+    "com.att.idp.videoservices.affirm.client",
+    "com.att.idp.videoservices.affirm.models",
+    "com.att.idp.videoservices.affirm.models.objectsrequest",
+    "com.att.idp.videoservices.affirm.models.objectsrequest.affirm",
+    "com.att.idp.videoservices.commons",
+    "com.att.idp.videoservices.config",
+    "com.att.idp.videoservices.dmamodels",
+    "com.att.idp.videoservices.dmarepository",
+    "com.att.idp.videoservices.dsi.client",
+    "com.att.idp.videoservices.exception",
+    "com.att.idp.videoservices.integration.csi",
+    "com.att.idp.videoservices.integration.csi.header",
+    "com.att.idp.videoservices.integration.csi.processor",
+    "com.att.idp.videoservices.integration.csi.request.builder",
+    "com.att.idp.videoservices.integration.csi.response",
+    "com.att.idp.videoservices.integration.evergent.client",
+    "com.att.idp.videoservices.integration.evergent.partnertransaction.model",
+    "com.att.idp.videoservices.integration.evergent.request",
+    "com.att.idp.videoservices.integration.evergent.response",
+    "com.att.idp.videoservices.integration.tvod",
+    "com.att.idp.videoservices.kafka",
+    "com.att.idp.videoservices.kafka.handler",
+    "com.att.idp.videoservices.message",
+    "com.att.idp.videoservices.model",
+    "com.att.idp.videoservices.model.creditcheck",
+    "com.att.idp.videoservices.model.creditcheck.request",
+    "com.att.idp.videoservices.model.creditcheck.response",
+    "com.att.idp.videoservices.model.request",
+    "com.att.idp.videoservices.model.response",
+    "com.att.idp.videoservices.model.tvod.request",
+    "com.att.idp.videoservices.model.tvod.response",
+    "com.att.idp.videoservices.resource",
+    "com.att.idp.videoservices.service",
+    "com.att.idp.videoservices.twilo.client",
+    "com.att.idp.videoservices.twilo.model",
+    "com.att.idp.videoservices.util",
+    "com.att.idp.videoservices.validator"
+  ],
+  "readme_signals": [
+    {
+      "headings": [],
+      "path": "README.md",
+      "short_signals": [
+        "Developer onboarding to IDP",
+        "https://wiki.web.att.com/display/SSI/Developer+Onboarding+to+IDP",
+        "To access the deployment pipeline for this service in AT&T Eco.",
+        "https://pipeline.web.att.com/uui",
+        "To access the Build Server"
+      ]
+    }
+  ],
+  "repo_name": "apm0015942-dpd-videoservicesms",
+  "repo_type": "Java Spring service",
+  "repo_url": "https://github.com/gulshansharma04/apm0015942-dpd-videoservicesms",
+  "requirement_keywords": [
+    "account",
+    "billing",
+    "checkout",
+    "credit",
+    "credit check",
+    "roles",
+    "message",
+    "messages",
+    "kafka"
+  ],
+  "scan_available": true,
+  "scan_policy": {
+    "ai_model_called": false,
+    "full_source_code_sent_to_ai": false,
+    "secret_files_skipped": true,
+    "source_files_sampled_for_framework_signals": true
+  },
+  "scheduled_jobs": [],
+  "skipped_sensitive_files": [],
+  "source_signal_files_scanned": 58,
+  "test_locations": [
+    "sum_junit_tests.sh",
+    "src/test",
+    "src/test/ist",
+    "src/test/ist/cadevtest",
+    "src/test/ist/cadevtest/VideoServicesMs",
+    "src/test/ist/cadevtest/VideoServicesMs/lisa.project",
+    "src/test/ist/cadevtest/VideoServicesMs/Configs",
+    "src/test/ist/cadevtest/VideoServicesMs/Configs/project.config",
+    "src/test/ist/cadevtest/VideoServicesMs/Tests",
+    "src/test/ist/cadevtest/VideoServicesMs/Tests/HelloTest.rsp",
+    "src/test/ist/cadevtest/VideoServicesMs/Tests/HelloTest.tst",
+    "src/test/ist/cadevtest/VideoServicesMs/Tests/AuditDocs",
+    "src/test/ist/cadevtest/VideoServicesMs/Tests/AuditDocs/DefaultAudit.aud",
+    "src/test/ist/cadevtest/VideoServicesMs/Tests/StagingDocs",
+    "src/test/ist/cadevtest/VideoServicesMs/Tests/StagingDocs/Run1User1Cycle.stg",
+    "src/test/ist/cadevtest/VideoServicesMs/Tests/StagingDocs/Run1User1CyclePF.stg",
+    "src/test/ist/cadevtest/VideoServicesMs/Tests/Subprocesses",
+    "src/test/ist/cadevtest/VideoServicesMs/Tests/Subprocesses/.keep",
+    "src/test/ist/cadevtest/VideoServicesMs/Tests/Suites",
+    "src/test/ist/cadevtest/VideoServicesMs/Tests/Suites/AllTestsSuite.ste",
+    "src/test/ist/cadevtest/VideoServicesMs/VirtualServices",
+    "src/test/ist/cadevtest/VideoServicesMs/VirtualServices/helloVS.vsm",
+    "src/test/ist/cadevtest/VideoServicesMs/VirtualServices/Images",
+    "src/test/ist/cadevtest/VideoServicesMs/VirtualServices/Images/helloVS.vsi",
+    "src/test/ist/cadevtest/VideoServicesMs/VirtualServices/VRScenarios",
+    "src/test/ist/cadevtest/VideoServicesMs/VirtualServices/VRScenarios/.keep",
+    "src/test/java",
+    "src/test/java/com",
+    "src/test/java/com/att",
+    "src/test/java/com/att/idp",
+    "src/test/java/com/att/idp/videoservices",
+    "src/test/java/com/att/idp/videoservices/component",
+    "src/test/java/com/att/idp/videoservices/component/BaseCompTest.java",
+    "src/test/java/com/att/idp/videoservices/component/ComponentTestSuite.java",
+    "src/test/java/com/att/idp/videoservices/component/JavaBeanTester.java",
+    "src/test/java/com/att/idp/videoservices/component/package-info.java",
+    "src/test/java/com/att/idp/videoservices/contract",
+    "src/test/java/com/att/idp/videoservices/contract/package-info.java",
+    "src/test/java/com/att/idp/videoservices/contract/consumer",
+    "src/test/java/com/att/idp/videoservices/contract/consumer/PactConsumerTestSuite.java",
+    "src/test/java/com/att/idp/videoservices/contract/provider",
+    "src/test/java/com/att/idp/videoservices/contract/provider/VerifyPacts.java",
+    "src/test/java/com/att/idp/videoservices/integration",
+    "src/test/java/com/att/idp/videoservices/integration/BaseIntegrationTest.java",
+    "src/test/java/com/att/idp/videoservices/integration/csi",
+    "src/test/java/com/att/idp/videoservices/integration/csi/header",
+    "src/test/java/com/att/idp/videoservices/integration/csi/header/CSIHeaderTest.java",
+    "src/test/java/com/att/idp/videoservices/integration/csi/processor",
+    "src/test/java/com/att/idp/videoservices/integration/csi/processor/CSIEuccProcessorTest.java",
+    "src/test/java/com/att/idp/videoservices/integration/csi/request"
+  ],
+  "ui_components": []
+}

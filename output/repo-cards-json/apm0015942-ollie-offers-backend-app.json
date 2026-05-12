@@ -1,0 +1,64 @@
+{
+  "ai_summary": "This appears to be a unknown related to Offers, catalog. The primary language is an unknown primary language. This summary was generated deterministically from metadata, filenames, folders, README signals, and dependency manifests.",
+  "apis_or_routes": [],
+  "application_role": "Role could not be determined from safe scan signals.",
+  "business_capabilities": [
+    "Offers",
+    "catalog"
+  ],
+  "confidence": {
+    "level": "low",
+    "reason": "Confidence is low because no strong deterministic classification signal was found.",
+    "score": 0.3
+  },
+  "configs": [],
+  "database_objects": [],
+  "default_branch": "main",
+  "dependencies": [],
+  "description": "",
+  "evidence": [
+    {
+      "detail": "Repository metadata source.",
+      "path": "repos/repo-list.csv",
+      "type": "metadata_source"
+    },
+    {
+      "detail": "Repository metadata source.",
+      "path": "gh repo view",
+      "type": "metadata_source"
+    },
+    {
+      "detail": "README headings and short descriptive lines were used.",
+      "path": "README.md",
+      "type": "readme"
+    },
+    {
+      "detail": "Matched catalog using keyword 'offers'.",
+      "path": "repo names",
+      "type": "business_capability"
+    }
+  ],
+  "external_integrations": [],
+  "important_files": [
+    "README.md"
+  ],
+  "key_directories": [],
+  "languages": [],
+  "last_updated": "2026-05-12T08:43:43Z",
+  "owners": [
+    "Gulshan Sharma"
+  ],
+  "primary_language": "",
+  "recent_change_summary": "GitHub reports the repository was last updated at 2026-05-12T08:43:43Z.",
+  "repo_name": "apm0015942-ollie-offers-backend-app",
+  "repo_type": "unknown",
+  "repo_url": "https://github.com/gulshansharma04/apm0015942-ollie-offers-backend-app",
+  "requirement_keywords": [
+    "offers"
+  ],
+  "scheduled_jobs": [],
+  "test_locations": [],
+  "topics": [],
+  "ui_components": [],
+  "visibility": "PRIVATE"
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "business_domain": "Checkout",
+    "default_branch": "master",
+    "description": "",
+    "github_repo": "gulshansharma04/apm0015942-dpd-checkoutms",
+    "languages": [],
+    "last_updated": "2026-05-11T22:19:23Z",
+    "metadata_sources": [
+      "repos/repo-list.csv",
+      "gh repo view"
+    ],
+    "metadata_warnings": [],
+    "owners": [
+      "Gulshan Sharma"
+    ],
+    "primary_language": "Java",
+    "repo_name": "apm0015942-dpd-checkoutms",
+    "repo_url": "https://github.com/gulshansharma04/apm0015942-dpd-checkoutms",
+    "topics": [],
+    "visibility": "PRIVATE"
+  },
+  {
+    "business_domain": "Offers",
+    "default_branch": "main",
+    "description": "",
+    "github_repo": "gulshansharma04/apm0015942-ollie-offers-frontend-app",
+    "languages": [],
+    "last_updated": "2026-05-12T08:44:11Z",
+    "metadata_sources": [
+      "repos/repo-list.csv",
+      "gh repo view"
+    ],
+    "metadata_warnings": [],
+    "owners": [
+      "Gulshan Sharma"
+    ],
+    "primary_language": "",
+    "repo_name": "apm0015942-ollie-offers-frontend-app",
+    "repo_url": "https://github.com/gulshansharma04/apm0015942-ollie-offers-frontend-app",
+    "topics": [],
+    "visibility": "PRIVATE"
+  },
+  {
+    "business_domain": "Offers",
+    "default_branch": "main",
+    "description": "",
+    "github_repo": "gulshansharma04/apm0015942-ollie-offers-backend-app",
+    "languages": [],
+    "last_updated": "2026-05-12T08:43:43Z",
+    "metadata_sources": [
+      "repos/repo-list.csv",
+      "gh repo view"
+    ],
+    "metadata_warnings": [],
+    "owners": [
+      "Gulshan Sharma"
+    ],
+    "primary_language": "",
+    "repo_name": "apm0015942-ollie-offers-backend-app",
+    "repo_url": "https://github.com/gulshansharma04/apm0015942-ollie-offers-backend-app",
+    "topics": [],
+    "visibility": "PRIVATE"
+  },
+  {
+    "business_domain": "Digital",
+    "default_branch": "master",
+    "description": "",
+    "github_repo": "gulshansharma04/apm0015942-dpd-videoservicesms",
+    "languages": [],
+    "last_updated": "2026-05-12T08:36:56Z",
+    "metadata_sources": [
+      "repos/repo-list.csv",
+      "gh repo view"
+    ],
+    "metadata_warnings": [],
+    "owners": [
+      "Gulshan Sharma"
+    ],
+    "primary_language": "Java",
+    "repo_name": "apm0015942-dpd-videoservicesms",
+    "repo_url": "https://github.com/gulshansharma04/apm0015942-dpd-videoservicesms",
+    "topics": [],
+    "visibility": "PRIVATE"
+  }
+]
